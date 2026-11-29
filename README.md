@@ -8,8 +8,8 @@ observability dashboard and a documented cost-optimization pass.
 
 ## Why this project exists
 
-Most portfolio pipelines stop at "data goes in, data comes out." This one
-is built to answer the questions a DevOps interview actually asks:
+Most pipelines stop at "data goes in, data comes out." This one
+is built to answer the questions:
 *What happens when something fails? What does it cost? How do you deploy
 changes safely?* Those answers live in this README, not just the code.
 
